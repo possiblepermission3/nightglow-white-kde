@@ -46,43 +46,6 @@ To remove it again:
 
 ```bash
 ./uninstall.sh
-```
-
-### Manual
-
-The `share/` directory mirrors `~/.local/share/`. Copy it over:
-
-```bash
-cp -a share/. ~/.local/share/
-```
-
-Then apply it from **System Settings → Colors & Themes → Global Theme →
-*NightGlow White***.
-
-### SDDM login theme (optional, system-wide)
-
-SDDM reads themes from a system directory, so it needs root:
-
-```bash
-sudo cp -a share/sddm/themes/nightglowwhite /usr/share/sddm/themes/
-```
-
-Then set it in `/etc/sddm.conf`:
-
-```ini
-[Theme]
-Current=nightglowwhite
-```
-
-### Kvantum style
-
-Open **Kvantum Manager** → *Change/Delete Theme* → select **NightglowWhite** →
-*Use this theme*.
-
-## Preview
-
-The Look & Feel package includes a preview image at
-`share/plasma/look-and-feel/org.magpie.ngw.desktop/contents/previews/preview.png`.
 
 ## Credits & License
 
